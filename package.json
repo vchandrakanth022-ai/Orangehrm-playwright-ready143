@@ -1,0 +1,24 @@
+{
+  "name": "orangehrm-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:navigation": "playwright test tests/navigation.spec.ts",
+    "test:pim": "playwright test tests/pim.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0"
+  }
+}
