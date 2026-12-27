@@ -2,7 +2,7 @@
 import { test, expect } from '../src/fixtures/test';
 import { env } from '../src/config/env';
 
-test.describe('OrangeHRM ornage orange hrm Login Tests', () => {
+test.describe('OrangeHRM ornageHRM orange hrm Login Tests', () => {
 
   test.beforeEach(async ({ loginPage }) => {
     await loginPage.goto();
